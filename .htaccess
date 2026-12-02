@@ -1,6 +1,6 @@
 # Used only when the site is hosted on tasjeel.ae (Apache / cPanel). Ignored on Netlify and Cloudflare.
 # Upload this file together with everything inside the "dist" folder.
-
+RedirectMatch 404 /\.git
 # Always use https://www.moorgateuae.com
 RewriteEngine On
 RewriteCond %{HTTPS} off [OR]
