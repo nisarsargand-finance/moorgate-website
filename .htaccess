@@ -7,6 +7,9 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} !^www\. [NC]
 RewriteRule ^ https://www.moorgateuae.com%{REQUEST_URI} [L,R=301]
 
+# Removed page: Branding and Re-Branding
+RewriteRule ^services/branding/?$ https://www.moorgateuae.com/categories/advisory/ [L,R=301]
+
 # Our custom 404 page
 ErrorDocument 404 /404.html
 
