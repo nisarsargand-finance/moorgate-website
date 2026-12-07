@@ -23,13 +23,13 @@ Hours: Monday to Saturday, 9:00 to 18:00
 - [UAE e-invoicing setup guide](https://www.moorgateuae.com/blogs/uae-e-invoicing-setup-guide/)
 - [UAE e-invoicing readiness assessment](https://www.moorgateuae.com/blogs/uae-e-invoicing-readiness-assessment/)
 - [UAE e-invoicing compliance checklist for small businesses](https://www.moorgateuae.com/blogs/uae-e-invoicing-checklist-small-business/)
-- [UAE e-invoicing explained](https://www.moorgateuae.com/blogs/uae-e-invoicing-explained/)
+- [UAE e-invoicing for beginners](https://www.moorgateuae.com/blogs/uae-e-invoicing-explained/)
 
 ## Tax
 - [VAT Registration](https://www.moorgateuae.com/services/vat-registration/)
 - [VAT De-registration](https://www.moorgateuae.com/services/vat-deregistration/)
-- [VAT registration in the UAE: threshold, documents and steps](https://www.moorgateuae.com/blogs/vat-registration-uae-requirements-and-procedure/)
-- [How to deregister for VAT in the UAE](https://www.moorgateuae.com/blogs/vat-deregistration-uae-when-and-how/)
+- [UAE VAT registration guide (2026): threshold, documents and steps](https://www.moorgateuae.com/blogs/vat-registration-uae-requirements-and-procedure/)
+- [When to deregister for VAT in the UAE](https://www.moorgateuae.com/blogs/vat-deregistration-uae-when-and-how/)
 - [Corporate Tax Registration](https://www.moorgateuae.com/services/corporate-tax-registration/)
 - [Corporate Tax De-registration](https://www.moorgateuae.com/services/corporate-tax-deregistration/)
 - [VAT and Corporate Tax Return Filing](https://www.moorgateuae.com/services/vat-corporate-tax-return-filing/)
@@ -44,13 +44,13 @@ Hours: Monday to Saturday, 9:00 to 18:00
 - [Software Implementation and Customization](https://www.moorgateuae.com/services/software-implementation/)
 - [Data Migration](https://www.moorgateuae.com/services/data-migration/)
 - [Training](https://www.moorgateuae.com/services/training/)
-- [Choosing accounting software for a UAE SME](https://www.moorgateuae.com/blogs/choosing-accounting-software-for-a-uae-sme/)
+- [Choosing accounting software for a UAE SME: a VAT and e-invoicing checklist](https://www.moorgateuae.com/blogs/choosing-accounting-software-for-a-uae-sme/)
 
 ## Advisory and CFO services
 - [Fractional CFO Service](https://www.moorgateuae.com/services/fractional-cfo/)
 - [How UAE e-invoicing works: 5-corner model, Peppol and EmaraTax](https://www.moorgateuae.com/blogs/uae-e-invoicing-five-corner-model-peppol/)
 - [Fractional CFO for startups in the UAE](https://www.moorgateuae.com/blogs/fractional-cfo-for-startups-uae/)
-- [Fractional CFO services in Dubai and the UAE: what a part-time CFO does](https://www.moorgateuae.com/blogs/what-does-a-fractional-cfo-do/)
+- [What does a fractional CFO do? Role, cost and when a UAE business needs one](https://www.moorgateuae.com/blogs/what-does-a-fractional-cfo-do/)
 - [Company Bank Account Opening](https://www.moorgateuae.com/services/bank-account-opening/)
 - [Feasibility Study](https://www.moorgateuae.com/services/feasibility-study/)
 - [Business Plan Preparation](https://www.moorgateuae.com/services/business-plan/)
