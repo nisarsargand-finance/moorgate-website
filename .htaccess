@@ -10,6 +10,9 @@ RewriteRule ^ https://www.moorgateuae.com%{REQUEST_URI} [L,R=301]
 # Removed page: Branding and Re-Branding
 RewriteRule ^services/branding/?$ https://www.moorgateuae.com/categories/advisory/ [L,R=301]
 
+# Short address for company formation
+RewriteRule ^company-formation/?$ https://www.moorgateuae.com/categories/company-formation/ [L,R=301]
+
 # Our custom 404 page
 ErrorDocument 404 /404.html
 
